@@ -24,6 +24,7 @@ mod rbf;
 mod selection;
 mod selector;
 mod signer;
+mod truc;
 
 pub use afs::*;
 pub use canonical_unspents::*;
@@ -39,6 +40,7 @@ pub use rbf::*;
 pub use selection::*;
 pub use selector::*;
 pub use signer::*;
+pub use truc::*;
 
 #[cfg(feature = "std")]
 pub(crate) mod collections {
